@@ -1,0 +1,13 @@
+*.obj	
+ClassA.cs
+*.dll
+*.vsmdi
+*.cache
+*.pdb
+*/bin/*
+*/obj/*
+1
+*.testsettings
+
+packages/
+Logs/

@@ -1,0 +1,288 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{3E11D8A9-5D48-4D12-9951-959A53A8B6A6}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Commerce.Application</RootNamespace>
+    <AssemblyName>Commerce.Application</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Azure|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Azure\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'AzureSandbox|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\AzureSandbox\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Autofac">
+      <HintPath>..\packages\Autofac.3.1.1\lib\net40\Autofac.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=4.4.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\EntityFramework.5.0.0\lib\net40\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Data.Edm, Version=5.6.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Data.Edm.5.6.0\lib\net40\Microsoft.Data.Edm.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Data.OData, Version=5.6.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Data.OData.5.6.0\lib\net40\Microsoft.Data.OData.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Data.Services.Client, Version=5.6.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Data.Services.Client.5.6.0\lib\net40\Microsoft.Data.Services.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAzure.Configuration, Version=1.8.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Microsoft.WindowsAzure.ConfigurationManager.1.8.0.0\lib\net35-full\Microsoft.WindowsAzure.Configuration.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAzure.Storage, Version=3.0.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\WindowsAzure.Storage.3.0.1.0\lib\net40\Microsoft.WindowsAzure.Storage.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=4.5.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.4.5.11\lib\net40\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="RazorEngine">
+      <HintPath>..\Lib\RazorEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="Stripe.net">
+      <HintPath>..\packages\Stripe.net.1.6.3\lib\net40\Stripe.net.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Helpers, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.2.0.30506.0\lib\net40\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.4.0.20710.0\lib\net40\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Razor.2.0.30506.0\lib\net40\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.2.0.30506.0\lib\net40\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.2.0.30506.0\lib\net40\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.2.0.30506.0\lib\net40\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Analytics\AnalyticsAggregator.cs" />
+    <Compile Include="Analytics\AnalyticsCollector.cs" />
+    <Compile Include="Analytics\AnalyticsRepository.cs" />
+    <Compile Include="Analytics\Entities\DateTotal.cs" />
+    <Compile Include="Analytics\Entities\PurchaseOrderEvent.cs" />
+    <Compile Include="Analytics\Entities\PurchaseSkuEvent.cs" />
+    <Compile Include="Analytics\Entities\RefundEvent.cs" />
+    <Compile Include="Analytics\Entities\RefundItem.cs" />
+    <Compile Include="Analytics\Entities\RefundSkuEvent.cs" />
+    <Compile Include="Analytics\Entities\SkuDateTotal.cs" />
+    <Compile Include="Analytics\Entities\SkuTotal.cs" />
+    <Compile Include="Analytics\IAnalyticsAggregator.cs" />
+    <Compile Include="Analytics\IAnalyticsCollector.cs" />
+    <Compile Include="Analytics\IAnalyticsRepository.cs" />
+    <Compile Include="Azure\AzureConfiguration.cs" />
+    <Compile Include="Azure\AzureFileResourceRepository.cs" />
+    <Compile Include="Azure\AzureLogEntryRepository.cs" />
+    <Compile Include="Azure\AzureLogger.cs" />
+    <Compile Include="Azure\AzureLogLevel.cs" />
+    <Compile Include="Azure\AzureMockMailService.cs" />
+    <Compile Include="Azure\LogEntry.cs" />
+    <Compile Include="Azure\MailDumpRow.cs" />
+    <Compile Include="Billing\BillingInfo.cs" />
+    <Compile Include="Billing\StateTax.cs" />
+    <Compile Include="Billing\Total.cs" />
+    <Compile Include="Billing\Transaction.cs" />
+    <Compile Include="Billing\TransactionType.cs" />
+    <Compile Include="Billing\TransactionTypeExtensions.cs" />
+    <Compile Include="CommerceApplicationModule.cs" />
+    <Compile Include="Email\AdminEmailBuilder.cs" />
+    <Compile Include="Email\ITemplateLocator.cs" />
+    <Compile Include="Email\Model\CustomerInquiry.cs" />
+    <Compile Include="Email\TemplateIdentifier.cs" />
+    <Compile Include="Email\WebAppTemplateLocator.cs" />
+    <Compile Include="File\EmbeddedResourceRepository.cs" />
+    <Compile Include="Email\ICustomerEmailBuilder.cs" />
+    <Compile Include="Email\CustomerEmailBuilder.cs" />
+    <Compile Include="Email\IAdminEmailBuilder.cs" />
+    <Compile Include="Email\EmailConfigAdapter.cs" />
+    <Compile Include="Email\EmailService.cs" />
+    <Compile Include="Email\IEmailConfigAdapter.cs" />
+    <Compile Include="Email\IEmailService.cs" />
+    <Compile Include="File\IEmbeddedResourceRepository.cs" />
+    <Compile Include="Email\Model\EmailMessage.cs" />
+    <Compile Include="Email\ITemplateEngine.cs" />
+    <Compile Include="Email\MockEmailService.cs" />
+    <Compile Include="Email\Model\SystemErrorModel.cs" />
+    <Compile Include="Email\TemplateEngine.cs" />
+    <Compile Include="File\BlankImageRepository.cs" />
+    <Compile Include="File\Entities\FileResource.cs" />
+    <Compile Include="File\Entities\ImageBundle.cs" />
+    <Compile Include="File\Entities\ImageDownload.cs" />
+    <Compile Include="File\Entities\ImageSize.cs" />
+    <Compile Include="File\Entities\ImageSizeExtensions.cs" />
+    <Compile Include="File\Entities\JsonImageBundle.cs" />
+    <Compile Include="File\FileResourceRepository.cs" />
+    <Compile Include="File\IBlankImageRepository.cs" />
+    <Compile Include="File\IFileResourceRepository.cs" />
+    <Compile Include="File\IImageBundleRepository.cs" />
+    <Compile Include="File\IImageDownloadService.cs" />
+    <Compile Include="File\IImageProcessor.cs" />
+    <Compile Include="File\ImageBundleRepository.cs" />
+    <Compile Include="File\ImageProcessor.cs" />
+    <Compile Include="Lists\Entities\Brand.cs" />
+    <Compile Include="Lists\Entities\BrandExtensions.cs" />
+    <Compile Include="Lists\Entities\Category.cs" />
+    <Compile Include="Lists\Entities\CategoryExtensions.cs" />
+    <Compile Include="Lists\Entities\CategoryHierarchy.cs" />
+    <Compile Include="Lists\Entities\Color.cs" />
+    <Compile Include="Lists\Entities\ColorExtensions.cs" />
+    <Compile Include="Lists\Entities\JsonBrand.cs" />
+    <Compile Include="Lists\Entities\JsonCategory.cs" />
+    <Compile Include="Lists\Entities\JsonColor.cs" />
+    <Compile Include="Lists\Entities\JsonSize.cs" />
+    <Compile Include="Lists\Entities\JsonSizeGroup.cs" />
+    <Compile Include="Lists\Entities\Size.cs" />
+    <Compile Include="Lists\Entities\SizeExtensions.cs" />
+    <Compile Include="Lists\Entities\SizeGroup.cs" />
+    <Compile Include="Lists\IJsonBrandRepository.cs" />
+    <Compile Include="Lists\IJsonCategoryRepository.cs" />
+    <Compile Include="Lists\IJsonColorRepository.cs" />
+    <Compile Include="Lists\IJsonSizeRepository.cs" />
+    <Compile Include="Lists\JsonBrandRepository.cs" />
+    <Compile Include="Lists\JsonCategoryRepository.cs" />
+    <Compile Include="Lists\JsonColorRepository.cs" />
+    <Compile Include="Lists\JsonSizeRepository.cs" />
+    <Compile Include="Database\PushMarketContext.cs" />
+    <Compile Include="Orders\Entities\Order.cs" />
+    <Compile Include="Orders\Entities\OrderLine.cs" />
+    <Compile Include="Orders\Entities\OrderLineGroup.cs" />
+    <Compile Include="Orders\Entities\OrderLineStatus.cs" />
+    <Compile Include="Orders\Entities\OrderLineStatusExtensions.cs" />
+    <Compile Include="Orders\Entities\OrderNote.cs" />
+    <Compile Include="Orders\Entities\OrderNumberGenerator.cs" />
+    <Compile Include="Orders\Entities\OrderRefund.cs" />
+    <Compile Include="Orders\Entities\OrderRequest.cs" />
+    <Compile Include="Orders\Entities\OrderRequestItem.cs" />
+    <Compile Include="Orders\Entities\OrderShipment.cs" />
+    <Compile Include="Orders\Entities\ShippingInfo.cs" />
+    <Compile Include="Orders\Entities\ShippingMethod.cs" />
+    <Compile Include="Orders\Entities\SubmitOrderResult.cs" />
+    <Compile Include="Orders\IOrderManager.cs" />
+    <Compile Include="Orders\IOrderService.cs" />
+    <Compile Include="Orders\OrderManager.cs" />
+    <Compile Include="Orders\OrderService.cs" />
+    <Compile Include="Payment\StripeConfigAdapter.cs" />
+    <Compile Include="Payment\IStripeConfigAdapter.cs" />
+    <Compile Include="Payment\IPaymentProcessor.cs" />
+    <Compile Include="Payment\MockPaymentProcessor.cs" />
+    <Compile Include="Payment\StripeConfiguration.cs" />
+    <Compile Include="Payment\StripePaymentProcessor.cs" />
+    <Compile Include="Products\Entities\ExtensionsMethods.cs" />
+    <Compile Include="Products\Entities\JsonProductColor.cs" />
+    <Compile Include="Products\Entities\JsonProductImage.cs" />
+    <Compile Include="Products\Entities\JsonProductInfo.cs" />
+    <Compile Include="Products\Entities\Product.cs" />
+    <Compile Include="Products\Entities\ProductColor.cs" />
+    <Compile Include="Products\Entities\ProductImage.cs" />
+    <Compile Include="Products\IInventoryRepository.cs" />
+    <Compile Include="Products\InventoryRepository.cs" />
+    <Compile Include="Products\IProductRepository.cs" />
+    <Compile Include="Products\ProductRepository.cs" />
+    <Compile Include="Products\Entities\ProductSize.cs" />
+    <Compile Include="Products\Entities\ProductSku.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Security\AggregateReadOnlyRepository.cs" />
+    <Compile Include="Security\AggregateWriteableRepository.cs" />
+    <Compile Include="Security\IPasswordResetLinkRepository.cs" />
+    <Compile Include="Security\MembershipReadableRepository.cs" />
+    <Compile Include="Security\MembershipWritableRepository.cs" />
+    <Compile Include="Security\PasswordResetLink.cs" />
+    <Compile Include="Security\PasswordResetLinkRepository.cs" />
+    <Compile Include="Shopping\CartIdentificationService.cs" />
+    <Compile Include="Shopping\CartManagementService.cs" />
+    <Compile Include="Shopping\CartRepository.cs" />
+    <Compile Include="Shopping\Entities\AddCartResponseCodes.cs" />
+    <Compile Include="Shopping\Entities\AdjustedCart.cs" />
+    <Compile Include="Shopping\Entities\Cart.cs" />
+    <Compile Include="Shopping\Entities\CartItem.cs" />
+    <Compile Include="Shopping\ICartIdentificationService.cs" />
+    <Compile Include="Shopping\ICartManagementService.cs" />
+    <Compile Include="Shopping\ICartRepository.cs" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\Pleiades.App.Foundation\Pleiades.App.Foundation.csproj">
+      <Project>{10CEE227-9B7C-4D97-B53A-229E8D45B15F}</Project>
+      <Name>Pleiades.App.Foundation</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Pleiades.Web.Security.Aggregate\Pleiades.Web.Security.Aggregate.csproj">
+      <Project>{3B3BE1C6-3D4E-4C72-915E-66852EC3578F}</Project>
+      <Name>Pleiades.Web.Security.Aggregate</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Pleiades.Web.Security.Membership\Pleiades.Web.Security.Membership.csproj">
+      <Project>{99DCCEB1-8B5B-4FE1-AF0C-B0126FC4AD82}</Project>
+      <Name>Pleiades.Web.Security.Membership</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
