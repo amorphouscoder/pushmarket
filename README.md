@@ -5,6 +5,7 @@ A fully custom-built e-commerce solution developed on the .NET stack circa 2013.
 ### 🛠 Tech Stack
 * **Backend:** C#, ASP.NET
 * **Cloud:** Azure
+* **Persistence:** SQL Server
 * **Frontend:** JavaScript, Knockout, Angular 1.0
 
 ### 📝 Project Note
